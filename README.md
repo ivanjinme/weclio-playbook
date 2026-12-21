@@ -19,3 +19,11 @@ Weclio 以 AI 原生的方式服务于药品、医疗器械、化妆品、食品
 ## 团队与上岗材料
 
 目前，我作为 Founder 直接与 AI Agent 协作，从基于 Paseo 的 [AI 开发团队](engineering/README.md) 开始。
+
+## Getting Started
+
+安装好 Paseo 后，给 Agent 发一句话，创建你的 AI 虚拟开发团队：
+
+```text
+请参考 https://github.com/ivanjinme/weclio-playbook 中的 engineering/，帮我在 Paseo 里创建一支 AI 虚拟开发团队，验证团队已就绪，并带我用 /team 开始第一次协作。
+```
