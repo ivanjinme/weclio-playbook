@@ -33,7 +33,7 @@ Weclio 以 AI 原生的方式服务于药品、医疗器械、化妆品、食品
 在新环境中，给 Agent 发一句话即可安装常用命令：
 
 ```text
-请从 https://github.com/ivanjinme/weclio-playbook 读取 prompts/README.md 和 skills/README.md，按说明为当前用户安装 Pi 的 /in-your-own-words、/review-fix、/retro、/pi-trajectory 命令和 review-agent Skill。如有同名但内容不同的文件，先问我再覆盖。核对安装结果，并告诉我如何在会话中验证。
+请从 https://github.com/ivanjinme/weclio-playbook 读取 prompts/README.md 和 skills/README.md，按说明为当前用户安装 Pi 的 /in-your-own-words、/goal-oriented-action、/review-fix、/retro、/pi-trajectory 命令和 review-agent Skill。如有同名但内容不同的文件，先问我再覆盖。核对安装结果，并告诉我如何在会话中验证。
 ```
 
 ## Getting Started

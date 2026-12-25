@@ -14,6 +14,10 @@
 
 让 Agent 用你的语言、自己的话复述你的目标和正在解决的问题。
 
+## [`/goal-oriented-action`](goal-oriented-action.md) · 从目标到行动
+
+用自己的话重述目标和要解决的问题，再提出行动建议并说明理由。
+
 ## [`/pi-trajectory`](pi-trajectory.md) · 定位当前会话
 
 让 Agent 核实并返回当前 Pi 会话的 JSONL 文件绝对路径，不输出会话内容。
