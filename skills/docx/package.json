@@ -1,0 +1,23 @@
+{
+  "name": "@weclio/pi-docx",
+  "version": "0.1.0",
+  "description": "Weclio-maintained Pi skill for Word document creation, editing, and validation.",
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ivanjinme/weclio-packages.git",
+    "directory": "skills/docx"
+  },
+  "keywords": ["pi-package", "docx"],
+  "files": [
+    "SKILL.md",
+    "LICENSE.txt",
+    "scripts/**/*.py",
+    "scripts/**/*.xml",
+    "scripts/**/*.xsd"
+  ],
+  "pi": {
+    "skills": ["./SKILL.md"]
+  },
+  "private": true
+}
